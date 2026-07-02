@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Successfully login</description>
+   <name>LG001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2f0d502a-61df-400b-94c1-717e692d9a08</testCaseGuid>
+</TestCaseEntity>
